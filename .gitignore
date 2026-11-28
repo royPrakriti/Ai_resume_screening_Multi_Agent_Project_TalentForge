@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Secrets - never commit real keys or passwords
+.env
+
+# Uploaded resumes - private candidate data
+backend/storage/
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# Windows
+Thumbs.db
+
+#just a demo one
+backend/sample_resumes
